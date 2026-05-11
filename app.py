@@ -1,4 +1,4 @@
 import streamlit as st
 
 
-st.tittle("Hola")
+st.title("Hola")
